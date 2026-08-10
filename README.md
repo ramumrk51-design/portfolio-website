@@ -1,5 +1,4 @@
-# portfolio-website
-portfolio-website
+
 🌐 Personal Portfolio Website
 
 Welcome to my personal portfolio website!
@@ -24,6 +23,8 @@ CSS3
 JavaScript
 Git & GitHub
 📂 Project Structure
+
+
 portfolio-website/
 │
 ├── index.html
@@ -33,6 +34,8 @@ portfolio-website/
 │   └── ...
 └── README.md
 💻 How to Run
+
+
 Clone this repository:
 git clone https://github.com/your-username/portfolio-website.git
 Open the project folder.
